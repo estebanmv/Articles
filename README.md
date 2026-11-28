@@ -19,7 +19,7 @@ the soufflé problem of Grover's search algorithm.
 
 ### Second document
 Inspired by the previous result, the second document `SATAlg.pdf` (which was produced
-in july of this year) presents an 
+in july of 2026) presents an 
 algorithm to solve k-SAT problems with a quantum channel. It takes a previous 
 algorithm and modifies it so that it solves a k-SAT problem. The process consists 
 of building a channel that has the ground state of a Hamiltonian as its fixed point. 
