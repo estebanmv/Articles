@@ -3,7 +3,7 @@ I have developed two manuscripts about searching protocols in quantum computing 
 them here so that there is evidence of the time they where written. I feel that in the middle of an avalanche of AI-generated mathematical
 results, some evidence of these writings must be there in the internet. I feel both documents could form one, in fact, the introduction has
 repeated segments. An independent introduction will be produced in due time. 
-Neither of these results used any asistance of AI nor human.
+Neither of these results used any AI nor human assistance.
 
 ### First document
 The first document `SrchBound.pdf` was produced in 2024 but was stored
