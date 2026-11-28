@@ -3,6 +3,7 @@ I have developed two manuscripts about searching protocols in quantum computing 
 them here so that there is evidence of the time they where written. I feel that in the middle of an avalanche of AI-generated mathematical
 results, some evidence of these writings must be there in the internet. I feel both documents could form one, in fact, the introduction has
 repeated segments. An independent introduction will be produced in due time. 
+Neither of these results used any asistance of AI nor human.
 
 ### First document
 The first document `SrchBound.pdf` was produced in 2024 but was stored
@@ -17,7 +18,8 @@ in a fast manner. As the result is the fixed point by construction it does not h
 the soufflé problem of Grover's search algorithm.
 
 ### Second document
-Inspired by the previous result, the second document `SATAlg.pdf` presents an 
+Inspired by the previous result, the second document `SATAlg.pdf` (which was produced
+in july of this year) presents an 
 algorithm to solve k-SAT problems with a quantum channel. It takes a previous 
 algorithm and modifies it so that it solves a k-SAT problem. The process consists 
 of building a channel that has the ground state of a Hamiltonian as its fixed point. 
